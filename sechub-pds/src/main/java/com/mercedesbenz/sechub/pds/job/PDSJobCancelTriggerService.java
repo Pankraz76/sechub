@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.job;
 
-import static com.mercedesbenz.sechub.pds.usecase.PDSDocumentationScopeConstants.SCOPE_JOB;
+import static com.mercedesbenz.sechub.pds.usecase.PDSDocumentationScopeConstants.*;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

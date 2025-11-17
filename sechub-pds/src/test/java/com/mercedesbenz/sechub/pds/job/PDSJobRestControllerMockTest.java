@@ -1,13 +1,13 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.job;
 
-import static com.mercedesbenz.sechub.test.PDSTestURLBuilder.https;
-import static com.mercedesbenz.sechub.test.TestConstants.SOURCECODE_ZIP;
-import static org.junit.jupiter.api.Assertions.assertEquals;
+import static com.mercedesbenz.sechub.test.PDSTestURLBuilder.*;
+import static com.mercedesbenz.sechub.test.TestConstants.*;
+import static org.junit.jupiter.api.Assertions.*;
+import static org.mockito.ArgumentMatchers.*;
 import static org.mockito.Mockito.*;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
 
 import java.util.UUID;
 

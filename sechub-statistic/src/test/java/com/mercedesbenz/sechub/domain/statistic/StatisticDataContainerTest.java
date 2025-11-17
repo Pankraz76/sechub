@@ -2,7 +2,7 @@
 package com.mercedesbenz.sechub.domain.statistic;
 
 import static org.junit.jupiter.api.Assertions.*;
-import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.*;
 
 import java.math.BigInteger;
 import java.util.List;

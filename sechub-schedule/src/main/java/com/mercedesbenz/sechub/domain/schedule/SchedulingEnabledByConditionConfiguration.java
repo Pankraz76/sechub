@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.schedule;
 
-import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.SCOPE_JOB;
+import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.*;
 
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.context.annotation.Configuration;

@@ -1,8 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.scenario1;
 
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.SUPER_ADMIN;
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.as;
+import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
 import static org.junit.Assert.*;
 
 import org.junit.Rule;

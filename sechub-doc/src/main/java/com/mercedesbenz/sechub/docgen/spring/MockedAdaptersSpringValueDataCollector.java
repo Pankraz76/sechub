@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.docgen.spring;
 
-import static com.mercedesbenz.sechub.sharedkernel.util.Assert.notNull;
+import static com.mercedesbenz.sechub.sharedkernel.util.Assert.*;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;

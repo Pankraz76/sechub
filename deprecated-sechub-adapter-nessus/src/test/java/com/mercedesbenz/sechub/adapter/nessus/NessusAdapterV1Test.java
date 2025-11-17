@@ -2,8 +2,7 @@
 package com.mercedesbenz.sechub.adapter.nessus;
 
 import static org.junit.Assert.*;
-import static org.mockito.Mockito.mock;
-import static org.mockito.Mockito.when;
+import static org.mockito.Mockito.*;
 
 import org.json.JSONObject;
 import org.junit.Before;

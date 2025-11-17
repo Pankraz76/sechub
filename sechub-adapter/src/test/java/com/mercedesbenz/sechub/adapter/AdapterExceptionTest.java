@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.adapter;
 
-import static com.mercedesbenz.sechub.adapter.AdapterException.throwAsAdapterException;
-import static org.hamcrest.Matchers.equalTo;
+import static com.mercedesbenz.sechub.adapter.AdapterException.*;
+import static org.hamcrest.Matchers.*;
 
 import org.junit.Rule;
 import org.junit.Test;

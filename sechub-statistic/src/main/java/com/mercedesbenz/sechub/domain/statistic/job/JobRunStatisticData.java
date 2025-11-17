@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.statistic.job;
 
-import static jakarta.persistence.EnumType.STRING;
+import static jakarta.persistence.EnumType.*;
 
 import java.math.BigInteger;
 import java.time.LocalDateTime;

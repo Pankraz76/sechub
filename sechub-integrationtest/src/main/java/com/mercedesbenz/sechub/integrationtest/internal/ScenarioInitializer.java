@@ -2,7 +2,7 @@
 package com.mercedesbenz.sechub.integrationtest.internal;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static org.junit.Assert.assertFalse;
+import static org.junit.Assert.*;
 
 import java.util.LinkedHashSet;
 import java.util.Set;

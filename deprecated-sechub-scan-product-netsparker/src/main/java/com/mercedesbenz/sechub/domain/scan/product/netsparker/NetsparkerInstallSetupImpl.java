@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.product.netsparker;
 
-import static com.mercedesbenz.sechub.domain.scan.product.netsparker.NetsparkerConstants.SCOPE_NETSPARKER;
+import static com.mercedesbenz.sechub.domain.scan.product.netsparker.NetsparkerConstants.*;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;

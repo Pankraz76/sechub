@@ -1,8 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.wrapper.secret.validator.execution;
 
-import static com.mercedesbenz.sechub.wrapper.secret.validator.support.SarifImporterKeys.SECRETSCAN_SERECO_SEVERITY;
-import static com.mercedesbenz.sechub.wrapper.secret.validator.support.SarifImporterKeys.SECRETSCAN_VALIDATED_BY_URL;
+import static com.mercedesbenz.sechub.wrapper.secret.validator.support.SarifImporterKeys.*;
 
 import org.springframework.stereotype.Service;
 

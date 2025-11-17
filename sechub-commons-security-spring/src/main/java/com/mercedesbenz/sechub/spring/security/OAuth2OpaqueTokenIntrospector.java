@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.spring.security;
 
-import static java.util.Objects.requireNonNull;
+import static java.util.Objects.*;
 
 import java.time.Duration;
 import java.time.Instant;

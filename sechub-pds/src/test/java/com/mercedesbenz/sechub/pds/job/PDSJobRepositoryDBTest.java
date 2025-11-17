@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.job;
 
-import static com.mercedesbenz.sechub.test.FlakyOlderThanTestWorkaround.olderThanForDelete;
+import static com.mercedesbenz.sechub.test.FlakyOlderThanTestWorkaround.*;
 import static org.junit.Assert.fail;
 import static org.junit.jupiter.api.Assertions.*;
 

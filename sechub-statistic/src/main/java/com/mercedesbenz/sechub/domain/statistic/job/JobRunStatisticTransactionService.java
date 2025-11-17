@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.statistic.job;
 
-import static com.mercedesbenz.sechub.sharedkernel.util.Assert.notNull;
+import static com.mercedesbenz.sechub.sharedkernel.util.Assert.*;
 
 import java.math.BigInteger;
 import java.time.LocalDateTime;

@@ -3,8 +3,7 @@ package com.mercedesbenz.sechub.integrationtest.scenario21;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
 import static com.mercedesbenz.sechub.integrationtest.scenario21.Scenario21.*;
-import static org.assertj.core.api.Assertions.assertThat;
-import static org.assertj.core.api.Assertions.fail;
+import static org.assertj.core.api.Assertions.*;
 
 import java.io.File;
 import java.net.URI;

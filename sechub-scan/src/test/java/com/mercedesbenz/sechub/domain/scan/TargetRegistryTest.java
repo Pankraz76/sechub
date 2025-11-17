@@ -3,8 +3,7 @@ package com.mercedesbenz.sechub.domain.scan;
 
 import static com.mercedesbenz.sechub.domain.scan.NetworkTargetType.*;
 import static org.junit.Assert.*;
-import static org.mockito.Mockito.mock;
-import static org.mockito.Mockito.when;
+import static org.mockito.Mockito.*;
 
 import java.util.List;
 

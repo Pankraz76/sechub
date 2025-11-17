@@ -1,12 +1,9 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.scenario4;
 
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.as;
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.expectHttpFailure;
-import static com.mercedesbenz.sechub.integrationtest.scenario4.Scenario4.PROJECT_1;
-import static com.mercedesbenz.sechub.integrationtest.scenario4.Scenario4.USER_1;
-import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.fail;
+import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
+import static com.mercedesbenz.sechub.integrationtest.scenario4.Scenario4.*;
+import static org.junit.Assert.*;
 
 import org.junit.Rule;
 import org.junit.Test;

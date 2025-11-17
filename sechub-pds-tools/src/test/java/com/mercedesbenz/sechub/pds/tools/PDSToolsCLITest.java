@@ -2,6 +2,7 @@
 package com.mercedesbenz.sechub.pds.tools;
 
 import static org.junit.jupiter.api.Assertions.*;
+import static org.mockito.ArgumentMatchers.*;
 import static org.mockito.Mockito.*;
 
 import java.io.File;

@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.docgen.messaging;
 
-import static com.mercedesbenz.sechub.docgen.GeneratorConstants.DEBUG;
-import static com.mercedesbenz.sechub.docgen.util.DocReflectionUtil.resolveUnproxiedClass;
+import static com.mercedesbenz.sechub.docgen.GeneratorConstants.*;
+import static com.mercedesbenz.sechub.docgen.util.DocReflectionUtil.*;
 
 import java.lang.annotation.Annotation;
 import java.util.ArrayList;

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.api;
 
-import static java.util.Objects.requireNonNull;
+import static java.util.Objects.*;
 import static org.junit.Assert.*;
 
 import java.util.Arrays;

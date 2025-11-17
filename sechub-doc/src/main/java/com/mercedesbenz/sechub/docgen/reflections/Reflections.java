@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.docgen.reflections;
 
-import static com.mercedesbenz.sechub.docgen.GeneratorConstants.DEBUG;
+import static com.mercedesbenz.sechub.docgen.GeneratorConstants.*;
 
 import java.io.File;
 import java.io.FileFilter;

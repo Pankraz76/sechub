@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.schedule;
 
-import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.*;
+import static org.mockito.ArgumentMatchers.*;
 import static org.mockito.Mockito.*;
 
 import java.util.Optional;
@@ -81,7 +82,7 @@ public class ScheduleJobMarkerServiceTest {
         /* test */
         verify(nextJobResolver).resolveNextJobUUID();
         verifyNoInteractions(jobRepository);
-        assertEquals(null, result);
+        assertEquals(null,result);
     }
 
 }

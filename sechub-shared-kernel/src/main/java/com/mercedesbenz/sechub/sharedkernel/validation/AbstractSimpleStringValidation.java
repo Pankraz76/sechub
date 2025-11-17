@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.sharedkernel.validation;
 
-import static com.mercedesbenz.sechub.commons.core.util.SimpleStringUtils.hasStandardAsciiLettersDigitsOrAdditionalAllowedCharacters;
+import static com.mercedesbenz.sechub.commons.core.util.SimpleStringUtils.*;
 
 public abstract class AbstractSimpleStringValidation extends AbstractValidation<String> {
 

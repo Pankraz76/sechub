@@ -1,8 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.project;
 
-import static com.mercedesbenz.sechub.sharedkernel.util.Assert.maxLength;
-import static com.mercedesbenz.sechub.sharedkernel.util.Assert.notNull;
+import static com.mercedesbenz.sechub.sharedkernel.util.Assert.*;
 
 import com.mercedesbenz.sechub.commons.core.MustBeKeptStable;
 import com.mercedesbenz.sechub.commons.model.template.TemplateType;

@@ -2,8 +2,7 @@
 package com.mercedesbenz.sechub.integrationtest.scenario1;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.scenario1.Scenario1.OWNER_1;
-import static com.mercedesbenz.sechub.integrationtest.scenario1.Scenario1.PROJECT_1;
+import static com.mercedesbenz.sechub.integrationtest.scenario1.Scenario1.*;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

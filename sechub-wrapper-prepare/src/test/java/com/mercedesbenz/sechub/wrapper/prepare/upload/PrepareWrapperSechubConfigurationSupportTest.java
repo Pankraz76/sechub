@@ -1,10 +1,9 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.wrapper.prepare.upload;
 
-import static com.mercedesbenz.sechub.commons.model.SecHubScanConfiguration.createFromJSON;
+import static com.mercedesbenz.sechub.commons.model.SecHubScanConfiguration.*;
 import static org.junit.jupiter.api.Assertions.*;
-import static org.mockito.Mockito.mock;
-import static org.mockito.Mockito.when;
+import static org.mockito.Mockito.*;
 
 import java.io.File;
 import java.io.IOException;
@@ -72,6 +71,7 @@ class PrepareWrapperSechubConfigurationSupportTest {
         /* prepare */
 
         when(prepareContext.getSecHubConfiguration()).thenReturn(null);
+
 
         Path testPath = Path.of("path");
         when(toolContext.getUploadDirectory()).thenReturn(testPath);

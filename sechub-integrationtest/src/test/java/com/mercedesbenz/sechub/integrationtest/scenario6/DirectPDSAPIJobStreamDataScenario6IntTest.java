@@ -2,9 +2,8 @@
 package com.mercedesbenz.sechub.integrationtest.scenario6;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.test.TestConstants.SOURCECODE_ZIP;
-import static org.junit.Assert.assertTrue;
-import static org.junit.Assert.fail;
+import static com.mercedesbenz.sechub.test.TestConstants.*;
+import static org.junit.Assert.*;
 
 import java.util.HashMap;
 import java.util.Iterator;

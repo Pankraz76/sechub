@@ -2,8 +2,7 @@
 package com.mercedesbenz.sechub.integrationtest.api;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.test.TestConstants.BINARIES_TAR;
-import static com.mercedesbenz.sechub.test.TestConstants.SOURCECODE_ZIP;
+import static com.mercedesbenz.sechub.test.TestConstants.*;
 import static org.junit.Assert.*;
 
 import java.io.File;

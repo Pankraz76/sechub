@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.security;
 
-import static com.mercedesbenz.sechub.integrationtest.SecurityTestHelper.TLS_V1_2;
+import static com.mercedesbenz.sechub.integrationtest.SecurityTestHelper.*;
 
 import javax.net.ssl.SSLContext;
 

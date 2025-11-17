@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.util;
 
-import static java.util.Objects.requireNonNull;
+import static java.util.Objects.*;
 
 import java.util.concurrent.Callable;
 

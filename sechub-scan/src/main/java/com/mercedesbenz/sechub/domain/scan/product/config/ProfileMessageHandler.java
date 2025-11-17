@@ -1,8 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.product.config;
 
-import static com.mercedesbenz.sechub.sharedkernel.messaging.MessageDataKeys.PROJECT_ASSIGNED_AND_ENABLED_PROFILE_IDS;
-import static com.mercedesbenz.sechub.sharedkernel.messaging.MessageDataKeys.PROJECT_IDS;
+import static com.mercedesbenz.sechub.sharedkernel.messaging.MessageDataKeys.*;
 
 import java.util.HashMap;
 import java.util.List;

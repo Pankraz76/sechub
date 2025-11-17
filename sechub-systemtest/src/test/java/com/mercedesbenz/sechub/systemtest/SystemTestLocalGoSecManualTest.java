@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.systemtest;
 
-import static com.mercedesbenz.sechub.systemtest.SystemTestAPI.params;
-import static com.mercedesbenz.sechub.test.TestUtil.createTempDirectoryInBuildFolder;
-import static org.junit.jupiter.api.Assertions.fail;
+import static com.mercedesbenz.sechub.systemtest.SystemTestAPI.*;
+import static com.mercedesbenz.sechub.test.TestUtil.*;
+import static org.junit.jupiter.api.Assertions.*;
 
 import java.io.File;
 import java.io.IOException;

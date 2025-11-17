@@ -1,10 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.server;
 
-import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.assertNull;
-import static org.mockito.Mockito.mock;
-import static org.mockito.Mockito.when;
+import static org.junit.Assert.*;
+import static org.mockito.Mockito.*;
 
 import java.util.UUID;
 
@@ -136,7 +134,8 @@ public class SecHubServerMDCAsyncHandlerInterceptorTest {
     @Test
     public void when_url_is_user_removes_project_data_false_positives_from_project_no_job_uuid_is_expected() throws Exception {
         /* prepare */
-        when(request.getRequestURI()).thenReturn("https://localhost/api/project/myprojectId/false-positive/project-data/unique-id");
+        when(request.getRequestURI())
+                .thenReturn("https://localhost/api/project/myprojectId/false-positive/project-data/unique-id");
 
         /* execute */
         interceptorToTest.preHandle(request, response, handler);

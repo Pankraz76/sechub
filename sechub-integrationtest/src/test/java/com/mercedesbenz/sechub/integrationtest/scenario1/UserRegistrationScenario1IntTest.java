@@ -2,7 +2,7 @@
 package com.mercedesbenz.sechub.integrationtest.scenario1;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.scenario1.Scenario1.USER_1;
+import static com.mercedesbenz.sechub.integrationtest.scenario1.Scenario1.*;
 import static org.junit.Assert.*;
 
 import org.junit.Rule;

@@ -2,8 +2,7 @@
 package com.mercedesbenz.sechub.pds.config;
 
 import static com.mercedesbenz.sechub.commons.pds.PDSDefaultParameterKeyConstants.*;
-import static com.mercedesbenz.sechub.commons.pds.PDSDefaultParameterValueConstants.DEFAULT_JOBSTORAGE_READ_RESILIENCE_RETRIES_MAX;
-import static com.mercedesbenz.sechub.commons.pds.PDSDefaultParameterValueConstants.DEFAULT_JOBSTORAGE_READ_RESILIENCE_RETRY_WAIT_SECONDS;
+import static com.mercedesbenz.sechub.commons.pds.PDSDefaultParameterValueConstants.*;
 
 import java.util.List;
 import java.util.Set;

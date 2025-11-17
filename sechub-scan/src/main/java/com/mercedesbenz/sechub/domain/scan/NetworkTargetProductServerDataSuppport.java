@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan;
 
-import static com.mercedesbenz.sechub.commons.core.util.SimpleStringUtils.isNotEmpty;
+import static com.mercedesbenz.sechub.commons.core.util.SimpleStringUtils.*;
 
 public class NetworkTargetProductServerDataSuppport {
 

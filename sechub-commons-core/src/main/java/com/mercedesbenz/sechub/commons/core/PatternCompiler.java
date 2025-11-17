@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.commons.core;
 
-import static java.util.Objects.requireNonNull;
+import static java.util.Objects.*;
 
 import java.util.regex.Pattern;
 import java.util.regex.PatternSyntaxException;

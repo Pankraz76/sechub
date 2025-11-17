@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.product.sereco;
 
-import static com.mercedesbenz.sechub.commons.core.CommonConstants.META_DATA_KEY_PRODUCT_CANCELED;
-import static com.mercedesbenz.sechub.sereco.ImportParameter.builder;
+import static com.mercedesbenz.sechub.commons.core.CommonConstants.*;
+import static com.mercedesbenz.sechub.sereco.ImportParameter.*;
 
 import java.io.IOException;
 import java.time.LocalDateTime;

@@ -1,10 +1,9 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.wrapper.prepare.modules.git;
 
-import static com.mercedesbenz.sechub.wrapper.prepare.InputValidatorExitcode.LOCATION_NOT_MATCHING_PATTERN;
+import static com.mercedesbenz.sechub.wrapper.prepare.InputValidatorExitcode.*;
 import static org.junit.jupiter.api.Assertions.*;
-import static org.mockito.Mockito.mock;
-import static org.mockito.Mockito.when;
+import static org.mockito.Mockito.*;
 
 import java.io.IOException;
 

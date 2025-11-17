@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.config;
 
-import static com.mercedesbenz.sechub.sharedkernel.validation.AssertValidResult.assertValid;
+import static com.mercedesbenz.sechub.sharedkernel.validation.AssertValidResult.*;
 
 import java.util.Optional;
 

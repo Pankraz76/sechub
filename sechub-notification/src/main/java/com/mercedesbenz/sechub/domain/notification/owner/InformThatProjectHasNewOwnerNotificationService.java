@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.notification.owner;
 
-import static java.util.Objects.requireNonNull;
+import static java.util.Objects.*;
 
 import java.util.Set;
 

@@ -2,7 +2,7 @@
 package com.mercedesbenz.sechub.systemtest;
 
 import static com.mercedesbenz.sechub.systemtest.TestConfigConstants.*;
-import static com.mercedesbenz.sechub.test.TestUtil.getSystemProperty;
+import static com.mercedesbenz.sechub.test.TestUtil.*;
 
 import com.mercedesbenz.sechub.systemtest.runtime.variable.TestEnvironmentProvider;
 import com.mercedesbenz.sechub.test.ManualTest;

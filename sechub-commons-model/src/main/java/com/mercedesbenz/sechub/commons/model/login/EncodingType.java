@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.commons.model.login;
 
-import static com.fasterxml.jackson.annotation.JsonFormat.Feature.ACCEPT_CASE_INSENSITIVE_PROPERTIES;
+import static com.fasterxml.jackson.annotation.JsonFormat.Feature.*;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
 

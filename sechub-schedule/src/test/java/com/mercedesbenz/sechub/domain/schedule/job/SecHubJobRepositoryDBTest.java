@@ -2,9 +2,9 @@
 package com.mercedesbenz.sechub.domain.schedule.job;
 
 import static com.mercedesbenz.sechub.commons.model.job.ExecutionState.*;
-import static com.mercedesbenz.sechub.domain.schedule.job.TestJobCreator.jobCreator;
-import static com.mercedesbenz.sechub.test.FlakyOlderThanTestWorkaround.olderThanForDelete;
-import static org.assertj.core.api.Assertions.assertThat;
+import static com.mercedesbenz.sechub.domain.schedule.job.TestJobCreator.*;
+import static com.mercedesbenz.sechub.test.FlakyOlderThanTestWorkaround.*;
+import static org.assertj.core.api.Assertions.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 import java.time.LocalDateTime;

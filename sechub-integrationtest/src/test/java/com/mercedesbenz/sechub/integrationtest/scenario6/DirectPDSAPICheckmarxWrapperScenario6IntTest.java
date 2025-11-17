@@ -2,7 +2,7 @@
 package com.mercedesbenz.sechub.integrationtest.scenario6;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.test.TestConstants.SOURCECODE_ZIP;
+import static com.mercedesbenz.sechub.test.TestConstants.*;
 
 import java.util.UUID;
 

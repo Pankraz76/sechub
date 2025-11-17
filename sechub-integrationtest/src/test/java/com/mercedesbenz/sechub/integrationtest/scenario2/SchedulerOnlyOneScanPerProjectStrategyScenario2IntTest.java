@@ -1,8 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.scenario2;
 
-import static com.mercedesbenz.sechub.integrationtest.api.AssertJob.assertJobHasNotRun;
-import static com.mercedesbenz.sechub.integrationtest.api.AssertJob.assertJobIsRunning;
+import static com.mercedesbenz.sechub.integrationtest.api.AssertJob.*;
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
 import static com.mercedesbenz.sechub.integrationtest.scenario2.Scenario2.*;
 

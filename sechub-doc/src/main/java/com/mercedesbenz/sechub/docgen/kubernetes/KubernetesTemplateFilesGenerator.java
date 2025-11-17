@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.docgen.kubernetes;
 
-import static com.mercedesbenz.sechub.docgen.util.DocGeneratorUtil.newLine;
+import static com.mercedesbenz.sechub.docgen.util.DocGeneratorUtil.*;
 
 import java.io.File;
 import java.io.IOException;

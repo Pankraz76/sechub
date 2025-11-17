@@ -1,13 +1,11 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.scenario14;
 
-import static com.mercedesbenz.sechub.commons.model.TrafficLight.YELLOW;
-import static com.mercedesbenz.sechub.integrationtest.api.IntegrationTestMockMode.NOT_MOCKED;
+import static com.mercedesbenz.sechub.commons.model.TrafficLight.*;
+import static com.mercedesbenz.sechub.integrationtest.api.IntegrationTestMockMode.*;
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.internal.IntegrationTestExampleConstants.PATH_TO_TARFILE_WITH_DIFFERENT_DATA_SECTIONS;
-import static com.mercedesbenz.sechub.integrationtest.internal.IntegrationTestExampleConstants.PATH_TO_ZIPFILE_WITH_DIFFERENT_DATA_SECTIONS;
-import static com.mercedesbenz.sechub.integrationtest.scenario14.Scenario14.PROJECT_1;
-import static com.mercedesbenz.sechub.integrationtest.scenario14.Scenario14.USER_1;
+import static com.mercedesbenz.sechub.integrationtest.internal.IntegrationTestExampleConstants.*;
+import static com.mercedesbenz.sechub.integrationtest.scenario14.Scenario14.*;
 
 import java.util.UUID;
 

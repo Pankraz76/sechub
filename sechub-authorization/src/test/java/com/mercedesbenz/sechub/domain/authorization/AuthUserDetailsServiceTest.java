@@ -1,9 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.authorization;
 
-import static com.mercedesbenz.sechub.sharedkernel.security.AuthorityConstants.AUTHORITY_ROLE_PREFIX;
-import static org.junit.Assert.assertEquals;
-import static org.junit.Assert.fail;
+import static com.mercedesbenz.sechub.sharedkernel.security.AuthorityConstants.*;
+import static org.junit.Assert.*;
 
 import java.util.Collection;
 import java.util.Iterator;

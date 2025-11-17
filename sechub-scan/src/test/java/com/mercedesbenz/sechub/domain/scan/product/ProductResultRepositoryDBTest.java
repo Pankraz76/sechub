@@ -2,10 +2,9 @@
 package com.mercedesbenz.sechub.domain.scan.product;
 
 import static com.mercedesbenz.sechub.sharedkernel.ProductIdentifier.*;
-import static com.mercedesbenz.sechub.test.FlakyOlderThanTestWorkaround.olderThanForDelete;
+import static com.mercedesbenz.sechub.test.FlakyOlderThanTestWorkaround.*;
 import static org.junit.Assert.*;
-import static org.mockito.Mockito.mock;
-import static org.mockito.Mockito.when;
+import static org.mockito.Mockito.*;
 
 import java.time.LocalDateTime;
 import java.util.List;

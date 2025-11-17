@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.wrapper.prepare;
 
-import static com.mercedesbenz.sechub.wrapper.prepare.modules.UsageExceptionExitCode.ONLY_ONE_REMOTE_DATA_CONFIGURATION_ALLOWED;
+import static com.mercedesbenz.sechub.wrapper.prepare.modules.UsageExceptionExitCode.*;
 
 import java.util.ArrayList;
 import java.util.List;

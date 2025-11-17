@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.sharedkernel.usecases.user;
 
-import static com.mercedesbenz.sechub.sharedkernel.usecases.UseCaseIdentifier.UC_SIGNUP;
+import static com.mercedesbenz.sechub.sharedkernel.usecases.UseCaseIdentifier.*;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;

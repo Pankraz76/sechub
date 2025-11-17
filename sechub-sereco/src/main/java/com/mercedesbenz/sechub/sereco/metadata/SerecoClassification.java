@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.sereco.metadata;
 
-import static com.mercedesbenz.sechub.commons.core.util.SimpleStringUtils.emptyToNull;
+import static com.mercedesbenz.sechub.commons.core.util.SimpleStringUtils.*;
 
 import java.util.Objects;
 

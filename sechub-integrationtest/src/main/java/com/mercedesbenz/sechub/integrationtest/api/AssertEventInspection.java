@@ -2,7 +2,7 @@
 package com.mercedesbenz.sechub.integrationtest.api;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static org.junit.Assert.fail;
+import static org.junit.Assert.*;
 
 import java.io.File;
 import java.util.ArrayList;

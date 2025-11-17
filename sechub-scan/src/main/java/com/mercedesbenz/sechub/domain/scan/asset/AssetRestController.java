@@ -1,8 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.asset;
 
-import static com.mercedesbenz.sechub.commons.core.CommonConstants.MULTIPART_CHECKSUM;
-import static com.mercedesbenz.sechub.commons.core.CommonConstants.MULTIPART_FILE;
+import static com.mercedesbenz.sechub.commons.core.CommonConstants.*;
 
 import java.io.IOException;
 import java.util.List;

@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.report;
 
-import static com.mercedesbenz.sechub.sharedkernel.UUIDTraceLogID.traceLogID;
-import static com.mercedesbenz.sechub.sharedkernel.util.Assert.notNull;
+import static com.mercedesbenz.sechub.sharedkernel.UUIDTraceLogID.*;
+import static com.mercedesbenz.sechub.sharedkernel.util.Assert.*;
 
 import java.time.LocalDateTime;
 import java.util.UUID;

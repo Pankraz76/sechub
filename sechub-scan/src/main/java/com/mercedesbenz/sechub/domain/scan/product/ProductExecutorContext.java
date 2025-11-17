@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.product;
 
-import static com.mercedesbenz.sechub.sharedkernel.util.Assert.notNull;
+import static com.mercedesbenz.sechub.sharedkernel.util.Assert.*;
 
 import java.net.URI;
 import java.util.ArrayList;

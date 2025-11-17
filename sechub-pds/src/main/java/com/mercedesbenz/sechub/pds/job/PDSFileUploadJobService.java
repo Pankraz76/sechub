@@ -2,9 +2,8 @@
 package com.mercedesbenz.sechub.pds.job;
 
 import static com.mercedesbenz.sechub.commons.core.CommonConstants.*;
-import static com.mercedesbenz.sechub.pds.job.PDSJobAssert.assertJobFound;
-import static com.mercedesbenz.sechub.pds.job.PDSJobAssert.assertJobIsInState;
-import static com.mercedesbenz.sechub.pds.util.PDSAssert.notNull;
+import static com.mercedesbenz.sechub.pds.job.PDSJobAssert.*;
+import static com.mercedesbenz.sechub.pds.util.PDSAssert.*;
 
 import java.io.IOException;
 import java.io.InputStream;

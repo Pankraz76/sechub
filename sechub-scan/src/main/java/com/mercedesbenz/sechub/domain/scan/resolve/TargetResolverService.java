@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.resolve;
 
-import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.SCOPE_SCAN;
+import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.*;
 
 import java.net.InetAddress;
 import java.net.URI;

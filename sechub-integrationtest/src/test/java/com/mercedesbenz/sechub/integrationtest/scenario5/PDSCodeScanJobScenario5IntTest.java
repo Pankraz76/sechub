@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.scenario5;
 
-import static com.mercedesbenz.sechub.commons.model.TrafficLight.RED;
-import static com.mercedesbenz.sechub.integrationtest.api.AssertJob.assertJobIsRunning;
-import static com.mercedesbenz.sechub.integrationtest.api.IntegrationTestMockMode.NOT_MOCKED;
+import static com.mercedesbenz.sechub.commons.model.TrafficLight.*;
+import static com.mercedesbenz.sechub.integrationtest.api.AssertJob.*;
+import static com.mercedesbenz.sechub.integrationtest.api.IntegrationTestMockMode.*;
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
 import static com.mercedesbenz.sechub.integrationtest.scenario5.Scenario5.*;
 import static org.junit.Assert.*;

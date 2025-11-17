@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.product.nessus;
 
-import static com.mercedesbenz.sechub.domain.scan.product.nessus.NessusConstants.SCOPE_NESSUS;
+import static com.mercedesbenz.sechub.domain.scan.product.nessus.NessusConstants.*;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;

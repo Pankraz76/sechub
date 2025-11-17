@@ -2,6 +2,7 @@
 package com.mercedesbenz.sechub.domain.scan.product.sereco;
 
 import static org.junit.Assert.*;
+import static org.mockito.ArgumentMatchers.*;
 import static org.mockito.Mockito.*;
 
 import org.junit.Before;

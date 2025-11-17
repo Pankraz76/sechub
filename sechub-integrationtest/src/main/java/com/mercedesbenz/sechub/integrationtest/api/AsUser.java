@@ -3,7 +3,7 @@ package com.mercedesbenz.sechub.integrationtest.api;
 
 import static com.mercedesbenz.sechub.integrationtest.api.IntegrationTestMockMode.*;
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.internal.IntegrationTestExampleConstants.PATH_TO_ZIPFILE_WITH_DIFFERENT_DATA_SECTIONS;
+import static com.mercedesbenz.sechub.integrationtest.internal.IntegrationTestExampleConstants.*;
 import static org.junit.Assert.*;
 
 import java.io.File;

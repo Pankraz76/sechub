@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.schedule.encryption;
 
-import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.SCOPE_ENCRYPTION;
+import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.*;
 
 import java.time.Duration;
 import java.time.LocalDateTime;

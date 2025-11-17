@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.administration.job;
 
-import static com.mercedesbenz.sechub.sharedkernel.util.Assert.notNull;
-import static jakarta.persistence.EnumType.STRING;
+import static com.mercedesbenz.sechub.sharedkernel.util.Assert.*;
+import static jakarta.persistence.EnumType.*;
 
 import java.time.LocalDateTime;
 import java.util.Objects;

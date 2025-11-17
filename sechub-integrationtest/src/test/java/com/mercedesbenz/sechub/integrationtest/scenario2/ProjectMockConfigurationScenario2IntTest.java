@@ -1,11 +1,10 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.scenario2;
 
-import static com.mercedesbenz.sechub.integrationtest.api.AssertExecutionResult.assertResult;
+import static com.mercedesbenz.sechub.integrationtest.api.AssertExecutionResult.*;
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.scenario2.Scenario2.PROJECT_1;
-import static com.mercedesbenz.sechub.integrationtest.scenario2.Scenario2.USER_1;
-import static org.junit.Assert.assertEquals;
+import static com.mercedesbenz.sechub.integrationtest.scenario2.Scenario2.*;
+import static org.junit.Assert.*;
 
 import java.util.Arrays;
 

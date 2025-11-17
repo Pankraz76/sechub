@@ -1,12 +1,11 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.scenario3;
 
-import static com.mercedesbenz.sechub.integrationtest.api.IntegrationTestJSONLocation.CLIENT_JSON_SOURCESCAN_GREEN_ZERO_WAIT;
+import static com.mercedesbenz.sechub.integrationtest.api.IntegrationTestJSONLocation.*;
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
 import static com.mercedesbenz.sechub.integrationtest.internal.IntegrationTestDefaultExecutorConfigurations.*;
-import static com.mercedesbenz.sechub.integrationtest.scenario3.Scenario3.PROJECT_1;
-import static com.mercedesbenz.sechub.integrationtest.scenario3.Scenario3.USER_1;
-import static org.junit.Assert.fail;
+import static com.mercedesbenz.sechub.integrationtest.scenario3.Scenario3.*;
+import static org.junit.Assert.*;
 
 import java.io.IOException;
 import java.util.List;

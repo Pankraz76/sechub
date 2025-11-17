@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.statistic.job;
 
-import static com.mercedesbenz.sechub.domain.statistic.job.AnalyticStatisticDataKey.ALL;
+import static com.mercedesbenz.sechub.domain.statistic.job.AnalyticStatisticDataKey.*;
 import static com.mercedesbenz.sechub.domain.statistic.job.JobRunStatisticDataType.*;
 
 import java.util.Optional;

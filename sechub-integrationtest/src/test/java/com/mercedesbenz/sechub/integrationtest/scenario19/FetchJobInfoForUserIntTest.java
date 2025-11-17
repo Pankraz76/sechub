@@ -2,8 +2,7 @@
 package com.mercedesbenz.sechub.integrationtest.scenario19;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.scenario19.Scenario19.PROJECT_1;
-import static com.mercedesbenz.sechub.integrationtest.scenario19.Scenario19.USER_1;
+import static com.mercedesbenz.sechub.integrationtest.scenario19.Scenario19.*;
 
 import java.util.Collections;
 import java.util.UUID;

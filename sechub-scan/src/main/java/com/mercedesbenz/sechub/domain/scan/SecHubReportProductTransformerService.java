@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan;
 
-import static com.mercedesbenz.sechub.sharedkernel.ProductIdentifier.SERECO;
-import static com.mercedesbenz.sechub.sharedkernel.util.Assert.notNull;
+import static com.mercedesbenz.sechub.sharedkernel.ProductIdentifier.*;
+import static com.mercedesbenz.sechub.sharedkernel.util.Assert.*;
 
 import java.util.List;
 import java.util.Map;

@@ -2,7 +2,7 @@
 package com.mercedesbenz.sechub.wrapper.prepare.modules.git;
 
 import static org.junit.jupiter.api.Assertions.*;
-import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.*;
 
 import java.net.URL;
 

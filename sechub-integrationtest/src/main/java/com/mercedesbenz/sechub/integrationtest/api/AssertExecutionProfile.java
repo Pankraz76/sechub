@@ -1,9 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.api;
 
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.SUPER_ADMIN;
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.as;
-import static com.mercedesbenz.sechub.integrationtest.internal.RetryAssertionErrorRunner.runWithRetries;
+import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
+import static com.mercedesbenz.sechub.integrationtest.internal.RetryAssertionErrorRunner.*;
 import static org.junit.Assert.*;
 
 import java.util.Arrays;

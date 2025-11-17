@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.docgen.usecase;
 
-import static com.mercedesbenz.sechub.docgen.GeneratorConstants.DEBUG;
+import static com.mercedesbenz.sechub.docgen.GeneratorConstants.*;
 
 import java.lang.annotation.Annotation;
 import java.util.ArrayList;

@@ -1,10 +1,9 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.docgen.messaging;
 
-import static com.mercedesbenz.sechub.docgen.GeneratorConstants.DEBUG;
-import static com.mercedesbenz.sechub.docgen.messaging.DomainUtil.createDomainName;
-import static com.mercedesbenz.sechub.docgen.messaging.DomainUtil.createDomainPartName;
-import static com.mercedesbenz.sechub.sharedkernel.util.Assert.notNull;
+import static com.mercedesbenz.sechub.docgen.GeneratorConstants.*;
+import static com.mercedesbenz.sechub.docgen.messaging.DomainUtil.*;
+import static com.mercedesbenz.sechub.sharedkernel.util.Assert.*;
 
 import java.lang.annotation.Annotation;
 import java.lang.reflect.Method;

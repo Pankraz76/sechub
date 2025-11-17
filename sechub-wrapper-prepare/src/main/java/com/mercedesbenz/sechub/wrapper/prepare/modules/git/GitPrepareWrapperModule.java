@@ -2,9 +2,8 @@
 package com.mercedesbenz.sechub.wrapper.prepare.modules.git;
 
 import static com.mercedesbenz.sechub.wrapper.prepare.cli.PrepareWrapperKeyConstants.*;
-import static com.mercedesbenz.sechub.wrapper.prepare.modules.UsageExceptionExitCode.CREDENTIALS_NOT_DEFINED;
-import static com.mercedesbenz.sechub.wrapper.prepare.modules.UsageExceptionExitCode.DOWNLOAD_NOT_SUCCESSFUL;
-import static com.mercedesbenz.sechub.wrapper.prepare.upload.UploadExceptionExitCode.GIT_REPOSITORY_UPLOAD_FAILED;
+import static com.mercedesbenz.sechub.wrapper.prepare.modules.UsageExceptionExitCode.*;
+import static com.mercedesbenz.sechub.wrapper.prepare.upload.UploadExceptionExitCode.*;
 
 import java.io.IOException;
 import java.nio.file.Files;

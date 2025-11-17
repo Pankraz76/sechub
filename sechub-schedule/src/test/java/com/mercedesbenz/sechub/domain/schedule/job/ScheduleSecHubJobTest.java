@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.schedule.job;
 
-import static com.mercedesbenz.sechub.test.PojoTester.testEqualsAndHashCodeCorrectImplemented;
+import static com.mercedesbenz.sechub.test.PojoTester.*;
 
 import java.util.UUID;
 

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.security;
 
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.assertSecurityLog;
+import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
 
 import java.net.URL;
 

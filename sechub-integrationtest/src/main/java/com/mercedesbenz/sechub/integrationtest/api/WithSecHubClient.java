@@ -1,9 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.api;
 
-import static com.mercedesbenz.sechub.test.TestConstants.SOURCECODE_ZIP;
-import static org.junit.Assert.assertNotNull;
-import static org.junit.Assert.fail;
+import static com.mercedesbenz.sechub.test.TestConstants.*;
+import static org.junit.Assert.*;
 
 import java.io.File;
 import java.io.IOException;

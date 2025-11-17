@@ -1,11 +1,10 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.adapter.pds;
 
-import static com.github.tomakehurst.wiremock.core.WireMockConfiguration.wireMockConfig;
-import static com.mercedesbenz.sechub.test.TestConstants.BINARIES_TAR;
-import static com.mercedesbenz.sechub.test.TestConstants.SOURCECODE_ZIP;
-import static org.junit.Assert.assertEquals;
-import static org.mockito.Mockito.mock;
+import static com.github.tomakehurst.wiremock.core.WireMockConfiguration.*;
+import static com.mercedesbenz.sechub.test.TestConstants.*;
+import static org.junit.Assert.*;
+import static org.mockito.Mockito.*;
 
 import java.io.ByteArrayInputStream;
 import java.util.Arrays;
