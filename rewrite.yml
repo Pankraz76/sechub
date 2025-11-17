@@ -11,6 +11,7 @@ tags:
 recipeList:
   - org.openrewrite.gradle.EnableGradleBuildCache
   - org.openrewrite.gradle.EnableGradleParallelExecution
+  # - org.openrewrite.java.security.JavaSecurityBestPractices
   # - org.openrewrite.java.RemoveUnusedImports
   - org.openrewrite.java.spring.boot3.SpringBoot33BestPractices
   # - io.moderne.java.spring.boot3.SpringBoot3BestPractices
