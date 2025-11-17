@@ -3,7 +3,8 @@ package com.mercedesbenz.sechub.integrationtest.scenario3;
 
 import static com.mercedesbenz.sechub.integrationtest.api.AssertReportUnordered.assertReportUnordered;
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.scenario3.Scenario3.*;
+import static com.mercedesbenz.sechub.integrationtest.scenario3.Scenario3.PROJECT_1;
+import static com.mercedesbenz.sechub.integrationtest.scenario3.Scenario3.USER_1;
 
 import java.util.UUID;
 import java.util.concurrent.TimeUnit;

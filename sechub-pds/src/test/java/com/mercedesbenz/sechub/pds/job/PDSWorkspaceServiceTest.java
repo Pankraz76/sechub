@@ -1,10 +1,10 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.job;
 
-import static com.mercedesbenz.sechub.test.TestConstants.*;
-import static java.io.File.*;
-import static org.assertj.core.api.Assertions.*;
-import static org.mockito.ArgumentMatchers.*;
+import static com.mercedesbenz.sechub.test.TestConstants.SOURCECODE_ZIP;
+import static java.io.File.separatorChar;
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.mockito.Mockito.*;
 
 import java.io.ByteArrayInputStream;

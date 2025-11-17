@@ -2,11 +2,10 @@
 package com.mercedesbenz.sechub.integrationtest.scenario3;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.as;
-import static com.mercedesbenz.sechub.integrationtest.internal.IntegrationTestDefaultProfiles.*;
+import static com.mercedesbenz.sechub.integrationtest.internal.IntegrationTestDefaultProfiles.PROFILE_1;
 import static com.mercedesbenz.sechub.integrationtest.scenario3.Scenario3.*;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.junit.Assert.*;
+import static org.junit.Assert.assertFalse;
 
 import java.util.List;
 import java.util.Set;

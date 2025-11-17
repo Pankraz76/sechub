@@ -2,7 +2,8 @@
 package com.mercedesbenz.sechub.integrationtest.scenario1;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static org.assertj.core.api.Assertions.*;
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 import java.io.File;
 import java.util.List;

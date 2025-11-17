@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.sharedkernel.cluster;
 
-import static java.lang.System.*;
+import static java.lang.System.getenv;
 
 /**
  * POD information. Uses environment entries provided by downward api.<br>

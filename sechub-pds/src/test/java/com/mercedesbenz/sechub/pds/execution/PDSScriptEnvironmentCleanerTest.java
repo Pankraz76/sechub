@@ -1,7 +1,7 @@
 //SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.execution;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import java.util.Collections;
 import java.util.LinkedHashMap;

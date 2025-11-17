@@ -2,8 +2,8 @@
 package com.mercedesbenz.sechub.integrationtest.scenario12;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.as;
-import static com.mercedesbenz.sechub.integrationtest.scenario12.Scenario12.*;
+import static com.mercedesbenz.sechub.integrationtest.scenario12.Scenario12.PROJECT_1;
+import static com.mercedesbenz.sechub.integrationtest.scenario12.Scenario12.USER_1;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.junit.Assert.*;
 

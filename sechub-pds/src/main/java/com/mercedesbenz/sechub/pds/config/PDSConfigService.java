@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.config;
 
-import static com.mercedesbenz.sechub.pds.autocleanup.PDSAutoCleanupConstants.*;
+import static com.mercedesbenz.sechub.pds.autocleanup.PDSAutoCleanupConstants.DEFAULT_AUTO_CLEANUP_CONFIG_AMOUNT;
+import static com.mercedesbenz.sechub.pds.autocleanup.PDSAutoCleanupConstants.DEFAULT_AUTO_CLEANUP_CONFIG_UNIT;
 
 import java.util.Optional;
 

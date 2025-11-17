@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.product.nessus;
 
-import static com.mercedesbenz.sechub.domain.scan.product.nessus.NessusConstants.*;
+import static com.mercedesbenz.sechub.domain.scan.product.nessus.NessusConstants.SCOPE_NESSUS;
 
 import java.util.Collections;
 import java.util.List;

@@ -3,7 +3,8 @@ package com.mercedesbenz.sechub.domain.scan.report;
 
 import static com.mercedesbenz.sechub.commons.model.ScanType.*;
 import static org.junit.jupiter.api.Assertions.*;
-import static org.mockito.Mockito.*;
+import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.when;
 
 import java.io.File;
 import java.util.List;

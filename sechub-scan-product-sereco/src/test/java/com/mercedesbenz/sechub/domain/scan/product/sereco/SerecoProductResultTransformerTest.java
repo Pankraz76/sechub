@@ -2,7 +2,7 @@
 package com.mercedesbenz.sechub.domain.scan.product.sereco;
 
 import static org.junit.jupiter.api.Assertions.*;
-import static org.mockito.Mockito.*;
+import static org.mockito.Mockito.mock;
 
 import java.util.Iterator;
 import java.util.List;

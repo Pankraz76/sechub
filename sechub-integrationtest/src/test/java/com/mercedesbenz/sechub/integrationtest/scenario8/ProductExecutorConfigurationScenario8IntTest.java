@@ -2,8 +2,9 @@
 package com.mercedesbenz.sechub.integrationtest.scenario8;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.scenario8.Scenario8.*;
-import static org.junit.Assert.*;
+import static com.mercedesbenz.sechub.integrationtest.scenario8.Scenario8.PROJECT_1;
+import static com.mercedesbenz.sechub.integrationtest.scenario8.Scenario8.USER_1;
+import static org.junit.Assert.assertEquals;
 
 import java.io.File;
 import java.util.UUID;

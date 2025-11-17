@@ -2,9 +2,8 @@
 package com.mercedesbenz.sechub.integrationtest.scenario9;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.as;
-import static com.mercedesbenz.sechub.integrationtest.scenario9.Scenario9.*;
-import static org.assertj.core.api.Assertions.*;
+import static com.mercedesbenz.sechub.integrationtest.scenario9.Scenario9.PROJECT_1;
+import static org.assertj.core.api.Assertions.assertThat;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.schedule.strategy;
 
-import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.*;
+import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.SCOPE_JOB;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

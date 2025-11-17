@@ -3,9 +3,12 @@ package com.mercedesbenz.sechub.integrationtest.scenario2;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
 import static com.mercedesbenz.sechub.integrationtest.api.TestDataConstants.*;
-import static com.mercedesbenz.sechub.integrationtest.scenario2.Scenario2.*;
-import static com.mercedesbenz.sechub.test.JUnitAssertionAddon.*;
-import static com.mercedesbenz.sechub.test.TestConstants.*;
+import static com.mercedesbenz.sechub.integrationtest.scenario2.Scenario2.PROJECT_1;
+import static com.mercedesbenz.sechub.integrationtest.scenario2.Scenario2.USER_1;
+import static com.mercedesbenz.sechub.test.JUnitAssertionAddon.UnitTestExecutable;
+import static com.mercedesbenz.sechub.test.JUnitAssertionAddon.assertThrowsExceptionContainingMessage;
+import static com.mercedesbenz.sechub.test.TestConstants.BINARIES_TAR;
+import static com.mercedesbenz.sechub.test.TestConstants.SOURCECODE_ZIP;
 import static org.junit.Assert.*;
 
 import java.io.BufferedOutputStream;

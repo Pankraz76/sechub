@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.scenario1;
 
-import static com.mercedesbenz.sechub.integrationtest.api.AssertJobScheduler.*;
+import static com.mercedesbenz.sechub.integrationtest.api.AssertJobScheduler.assertJobSchedulerDisabled;
+import static com.mercedesbenz.sechub.integrationtest.api.AssertJobScheduler.assertJobSchedulerEnabled;
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
 
 import org.junit.After;

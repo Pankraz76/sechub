@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.schedule;
 
-import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.*;
-import static com.mercedesbenz.sechub.sharedkernel.logging.AlertLogReason.*;
-import static com.mercedesbenz.sechub.sharedkernel.logging.AlertLogType.*;
+import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.SCOPE_JOB;
+import static com.mercedesbenz.sechub.sharedkernel.logging.AlertLogReason.CPU_OVERLOAD;
+import static com.mercedesbenz.sechub.sharedkernel.logging.AlertLogReason.MEMORY_OVERLOAD;
+import static com.mercedesbenz.sechub.sharedkernel.logging.AlertLogType.SCHEDULER_PROBLEM;
 
 import java.util.concurrent.ThreadLocalRandom;
 

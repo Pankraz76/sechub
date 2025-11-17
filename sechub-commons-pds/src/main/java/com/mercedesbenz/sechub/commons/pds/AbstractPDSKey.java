@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.commons.pds;
 
-import static java.util.Objects.*;
+import static java.util.Objects.requireNonNull;
 
 public abstract class AbstractPDSKey<T extends PDSKey> implements PDSKey {
 

@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.api.java.demo;
 
-import static com.mercedesbenz.sechub.api.java.demo.DemoUtils.*;
+import static com.mercedesbenz.sechub.api.java.demo.DemoUtils.assumeEquals;
+import static com.mercedesbenz.sechub.api.java.demo.DemoUtils.logTitle;
 
 import java.net.URI;
 

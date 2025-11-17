@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.adapter;
 
-import static com.mercedesbenz.sechub.adapter.TimeConstants.*;
+import static com.mercedesbenz.sechub.adapter.TimeConstants.TIME_1_MINUTE_IN_MILLISECONDS;
 
 import java.util.LinkedHashMap;
 import java.util.Map;

@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.product.sereco;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.mockito.Mockito.*;
 
 import java.util.Collections;
@@ -165,10 +166,10 @@ class SerecoProjectDataWebScanFalsePositiveSupportTest {
         when(MOCKED_MATCHER.matches()).thenReturn(false);
 
         /* execute */
-       boolean result = supportToTest.isMatchingUrlPattern(MATCHING_URL, patternMap);
+        boolean result = supportToTest.isMatchingUrlPattern(MATCHING_URL, patternMap);
 
-       /* test */
-       assertFalse(result);
+        /* test */
+        assertFalse(result);
     }
 
     @Test
@@ -177,10 +178,10 @@ class SerecoProjectDataWebScanFalsePositiveSupportTest {
         when(MOCKED_MATCHER.matches()).thenReturn(true);
 
         /* execute */
-       boolean result = supportToTest.isMatchingUrlPattern(MATCHING_URL, patternMap);
+        boolean result = supportToTest.isMatchingUrlPattern(MATCHING_URL, patternMap);
 
-       /* test */
-       assertTrue(result);
+        /* test */
+        assertTrue(result);
     }
 
     /*-------------------------------------HELPERS----------------------------------------------*/

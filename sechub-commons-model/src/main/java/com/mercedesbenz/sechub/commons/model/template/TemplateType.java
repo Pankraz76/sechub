@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.commons.model.template;
 
-import static com.mercedesbenz.sechub.commons.model.template.TemplateIdenifierConstants.*;
+import static com.mercedesbenz.sechub.commons.model.template.TemplateIdenifierConstants.ID_WEBSCAN_LOGIN;
 
 import com.fasterxml.jackson.annotation.JsonAlias;
 import com.mercedesbenz.sechub.commons.core.MustBeKeptStable;

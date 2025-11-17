@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.developertools.admin.ui.action.config;
 
-import static com.mercedesbenz.sechub.developertools.admin.ui.DialogGridBagConstraintsFactory.*;
+import static com.mercedesbenz.sechub.developertools.admin.ui.DialogGridBagConstraintsFactory.createComponentConstraint;
+import static com.mercedesbenz.sechub.developertools.admin.ui.DialogGridBagConstraintsFactory.createLabelConstraint;
 
 import java.awt.BorderLayout;
 import java.awt.Color;

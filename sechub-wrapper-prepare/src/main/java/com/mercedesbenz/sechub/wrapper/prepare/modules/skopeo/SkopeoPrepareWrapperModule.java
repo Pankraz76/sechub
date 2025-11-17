@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.wrapper.prepare.modules.skopeo;
 
-import static com.mercedesbenz.sechub.wrapper.prepare.cli.PrepareWrapperKeyConstants.*;
-import static com.mercedesbenz.sechub.wrapper.prepare.modules.UsageExceptionExitCode.*;
-import static com.mercedesbenz.sechub.wrapper.prepare.upload.UploadExceptionExitCode.*;
+import static com.mercedesbenz.sechub.wrapper.prepare.cli.PrepareWrapperKeyConstants.KEY_PDS_PREPARE_MODULE_SKOPEO_ENABLED;
+import static com.mercedesbenz.sechub.wrapper.prepare.modules.UsageExceptionExitCode.CREDENTIALS_NOT_DEFINED;
+import static com.mercedesbenz.sechub.wrapper.prepare.modules.UsageExceptionExitCode.DOWNLOAD_NOT_SUCCESSFUL;
+import static com.mercedesbenz.sechub.wrapper.prepare.upload.UploadExceptionExitCode.SKOPEO_BINARY_UPLOAD_FAILED;
 
 import java.io.IOException;
 import java.nio.file.Path;

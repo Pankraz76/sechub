@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.job;
 
-import static com.mercedesbenz.sechub.pds.job.PDSJobAssert.*;
+import static com.mercedesbenz.sechub.pds.job.PDSJobAssert.assertJobFound;
 
 import java.util.UUID;
 

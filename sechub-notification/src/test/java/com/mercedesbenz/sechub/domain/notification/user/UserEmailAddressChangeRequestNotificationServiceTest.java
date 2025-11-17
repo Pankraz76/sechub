@@ -3,7 +3,6 @@ package com.mercedesbenz.sechub.domain.notification.user;
 
 import static com.mercedesbenz.sechub.domain.notification.user.UserEmailAddressChangeRequestNotificationService.EMAIL_SUBJECT_ADDRESS;
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.junit.jupiter.api.Assertions.*;
 import static org.mockito.Mockito.*;
 
 import java.util.List;

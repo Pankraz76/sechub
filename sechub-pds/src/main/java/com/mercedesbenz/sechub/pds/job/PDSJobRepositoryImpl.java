@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.job;
 
-import static com.mercedesbenz.sechub.commons.pds.data.PDSJobStatusState.*;
+import static com.mercedesbenz.sechub.commons.pds.data.PDSJobStatusState.READY_TO_START;
 import static com.mercedesbenz.sechub.pds.job.PDSJob.*;
 
 import java.util.List;

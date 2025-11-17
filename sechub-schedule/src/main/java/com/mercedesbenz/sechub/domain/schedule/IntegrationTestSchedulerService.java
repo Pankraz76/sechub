@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.schedule;
 
-import static com.mercedesbenz.sechub.domain.schedule.job.ScheduleSecHubJob.*;
+import static com.mercedesbenz.sechub.domain.schedule.job.ScheduleSecHubJob.PROPERTY_STARTED;
 
 import java.util.Optional;
 import java.util.UUID;

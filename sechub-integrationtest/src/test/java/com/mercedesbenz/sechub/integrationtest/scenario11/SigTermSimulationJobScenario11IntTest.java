@@ -2,9 +2,9 @@
 package com.mercedesbenz.sechub.integrationtest.scenario11;
 
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.as;
-import static com.mercedesbenz.sechub.integrationtest.scenario11.Scenario11.*;
-import static org.assertj.core.api.Assertions.*;
+import static com.mercedesbenz.sechub.integrationtest.scenario11.Scenario11.PROJECT_1;
+import static com.mercedesbenz.sechub.integrationtest.scenario11.Scenario11.USER_1;
+import static org.assertj.core.api.Assertions.assertThat;
 
 import java.util.List;
 import java.util.UUID;
