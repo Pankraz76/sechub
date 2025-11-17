@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.report;
 
-import static com.mercedesbenz.sechub.test.PojoTester.*;
+import static com.mercedesbenz.sechub.test.PojoTester.testEqualsAndHashCodeCorrectImplemented;
 
 import java.util.UUID;
 

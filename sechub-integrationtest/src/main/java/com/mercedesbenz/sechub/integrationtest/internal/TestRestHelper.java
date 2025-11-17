@@ -4,7 +4,7 @@ package com.mercedesbenz.sechub.integrationtest.internal;
 import static com.mercedesbenz.sechub.commons.core.CommonConstants.FILE_SIZE_HEADER_FIELD_NAME;
 import static com.mercedesbenz.sechub.commons.core.CommonConstants.MULTIPART_CHECKSUM;
 import static com.mercedesbenz.sechub.commons.core.CommonConstants.MULTIPART_FILE;
-import static org.springframework.http.HttpEntity.*;
+import static org.springframework.http.HttpEntity.EMPTY;
 
 import java.io.BufferedReader;
 import java.io.File;

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.server.core;
 
-import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.*;
+import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.SCOPE_DEVELOPMENT_ONLY;
 
 import java.util.Map;
 

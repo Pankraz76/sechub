@@ -2,9 +2,11 @@
 package com.mercedesbenz.sechub.integrationtest.scenario3;
 
 import static com.mercedesbenz.sechub.integrationtest.api.AssertReportUnordered.assertReportUnordered;
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.scenario3.Scenario3.*;
-import static org.junit.Assert.*;
+import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.as;
+import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.assertUserJobInfo;
+import static com.mercedesbenz.sechub.integrationtest.scenario3.Scenario3.PROJECT_1;
+import static com.mercedesbenz.sechub.integrationtest.scenario3.Scenario3.USER_1;
+import static org.junit.Assert.assertTrue;
 
 import java.util.UUID;
 

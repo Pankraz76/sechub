@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.docgen.usecase;
 
-import static com.mercedesbenz.sechub.docgen.GeneratorConstants.*;
-import static com.mercedesbenz.sechub.sharedkernel.util.Assert.*;
+import static com.mercedesbenz.sechub.docgen.GeneratorConstants.DEBUG;
+import static com.mercedesbenz.sechub.sharedkernel.util.Assert.notNull;
 
 import java.io.File;
 import java.io.FileFilter;

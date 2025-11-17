@@ -1,9 +1,10 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.scenario20;
 
-import static com.mercedesbenz.sechub.commons.model.TrafficLight.*;
+import static com.mercedesbenz.sechub.commons.model.TrafficLight.YELLOW;
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.scenario20.Scenario20.*;
+import static com.mercedesbenz.sechub.integrationtest.scenario20.Scenario20.PROJECT_1;
+import static com.mercedesbenz.sechub.integrationtest.scenario20.Scenario20.USER_1;
 
 import java.util.UUID;
 

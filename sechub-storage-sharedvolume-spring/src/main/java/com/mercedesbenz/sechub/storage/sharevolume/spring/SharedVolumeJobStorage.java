@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.storage.sharevolume.spring;
 
-import static java.util.Objects.*;
+import static java.util.Objects.requireNonNull;
 
 import java.nio.file.Path;
 import java.util.UUID;

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.job;
 
-import static com.mercedesbenz.sechub.pds.usecase.PDSDocumentationScopeConstants.*;
+import static com.mercedesbenz.sechub.pds.usecase.PDSDocumentationScopeConstants.SCOPE_JOB;
 
 import java.time.Instant;
 import java.time.LocalDateTime;

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.tools.systemtest;
 
-import static com.mercedesbenz.sechub.commons.core.util.SimpleStringUtils.*;
+import static com.mercedesbenz.sechub.commons.core.util.SimpleStringUtils.isNotEmpty;
 
 import java.io.File;
 import java.io.FileNotFoundException;

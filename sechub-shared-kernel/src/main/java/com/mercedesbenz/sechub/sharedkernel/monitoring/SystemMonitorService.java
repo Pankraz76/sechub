@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.sharedkernel.monitoring;
 
-import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.*;
+import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.SCOPE_MONITORING;
 
 import java.io.IOException;
 import java.lang.management.ManagementFactory;

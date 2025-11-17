@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.execution;
 
-import static com.mercedesbenz.sechub.pds.util.PDSAssert.*;
+import static com.mercedesbenz.sechub.pds.util.PDSAssert.notNull;
 
 import java.util.ArrayList;
 import java.util.Iterator;

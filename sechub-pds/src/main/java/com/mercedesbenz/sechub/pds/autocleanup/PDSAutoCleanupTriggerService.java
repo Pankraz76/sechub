@@ -2,7 +2,7 @@
 package com.mercedesbenz.sechub.pds.autocleanup;
 
 import static com.mercedesbenz.sechub.pds.autocleanup.PDSAutoCleanupConstants.*;
-import static com.mercedesbenz.sechub.pds.usecase.PDSDocumentationScopeConstants.*;
+import static com.mercedesbenz.sechub.pds.usecase.PDSDocumentationScopeConstants.SCOPE_AUTO_CLEANUP;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.scheduling.annotation.Scheduled;

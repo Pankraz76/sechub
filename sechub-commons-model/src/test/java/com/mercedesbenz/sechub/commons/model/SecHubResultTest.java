@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.commons.model;
 
-import static com.mercedesbenz.sechub.commons.model.AssertSecHubResult.*;
-import static org.junit.jupiter.api.Assertions.*;
+import static com.mercedesbenz.sechub.commons.model.AssertSecHubResult.assertSecHubResult;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.Test;
 

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.schedule;
 
-import static com.mercedesbenz.sechub.domain.schedule.job.SecHubJobTraceLogID.*;
+import static com.mercedesbenz.sechub.domain.schedule.job.SecHubJobTraceLogID.traceLogID;
 
 import java.time.LocalDateTime;
 import java.util.Map;

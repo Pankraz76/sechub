@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.asset;
 
-import static org.assertj.core.api.Assertions.*;
-import static org.mockito.ArgumentMatchers.*;
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.mockito.Mockito.*;
 
 import java.io.ByteArrayInputStream;
@@ -46,14 +46,14 @@ class AssetServiceTest {
     @Test
     void fetchAllAssetIds_returns_result_from_repo() {
         /* prepare */
-        when(repository.fetchAllAssetIds()).thenReturn(List.of("asset1","asset2"));
+        when(repository.fetchAllAssetIds()).thenReturn(List.of("asset1", "asset2"));
 
         /* execute */
         List<String> result = serviceToTest.fetchAllAssetIds();
 
         /* test */
         verify(repository).fetchAllAssetIds();
-        assertThat(result).contains("asset1","asset2");
+        assertThat(result).contains("asset1", "asset2");
     }
 
     @Test

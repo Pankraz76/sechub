@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.pds.encryption;
 
-import static com.mercedesbenz.sechub.pds.usecase.PDSDocumentationScopeConstants.*;
+import static com.mercedesbenz.sechub.pds.usecase.PDSDocumentationScopeConstants.SCOPE_ENCRYPTION;
 
 import java.util.List;
 

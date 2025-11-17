@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.product.pds;
 
-import static com.mercedesbenz.sechub.sharedkernel.util.Assert.*;
+import static com.mercedesbenz.sechub.sharedkernel.util.Assert.notNull;
 
 import com.mercedesbenz.sechub.adapter.pds.PDSAdapterResilienceConsultant;
 import com.mercedesbenz.sechub.commons.pds.PDSKeyProvider;

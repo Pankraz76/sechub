@@ -1,9 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.schedule.autocleanup;
 
-import static org.assertj.core.api.Assertions.*;
-import static org.junit.jupiter.api.Assertions.*;
-import static org.mockito.ArgumentMatchers.*;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
+import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.mockito.Mockito.*;
 
 import java.time.LocalDateTime;
@@ -87,10 +86,10 @@ class ScheduleAutoCleanupServiceTest {
         when(jobDataRepository.deleteJobDataOlderThan(cleanTime)).thenThrow(TestCanaryException.class);
 
         /* execute */
-        assertThatThrownBy(()->serviceToTest.cleanup()).isInstanceOf(TestCanaryException.class);
+        assertThatThrownBy(() -> serviceToTest.cleanup()).isInstanceOf(TestCanaryException.class);
 
         /* test */
-        verify(encryptionPoolCleanupService,never()).cleanupCipherPoolDataIfNecessaryAndPossible();
+        verify(encryptionPoolCleanupService, never()).cleanupCipherPoolDataIfNecessaryAndPossible();
 
     }
 
@@ -104,10 +103,10 @@ class ScheduleAutoCleanupServiceTest {
         when(jobRepository.deleteJobsOlderThan(cleanTime)).thenThrow(TestCanaryException.class);
 
         /* execute */
-        assertThatThrownBy(()->serviceToTest.cleanup()).isInstanceOf(TestCanaryException.class);
+        assertThatThrownBy(() -> serviceToTest.cleanup()).isInstanceOf(TestCanaryException.class);
 
         /* test */
-        verify(encryptionPoolCleanupService,never()).cleanupCipherPoolDataIfNecessaryAndPossible();
+        verify(encryptionPoolCleanupService, never()).cleanupCipherPoolDataIfNecessaryAndPossible();
 
     }
 

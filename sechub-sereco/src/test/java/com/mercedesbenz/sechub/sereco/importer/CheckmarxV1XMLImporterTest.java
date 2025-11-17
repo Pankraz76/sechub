@@ -1,8 +1,9 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.sereco.importer;
 
-import static com.mercedesbenz.sechub.sereco.test.AssertVulnerabilities.*;
-import static org.junit.jupiter.api.Assertions.*;
+import static com.mercedesbenz.sechub.sereco.test.AssertVulnerabilities.assertVulnerabilities;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
 
 import java.io.IOException;
 import java.util.Iterator;

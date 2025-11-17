@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.schedule.job;
 
-import static com.mercedesbenz.sechub.domain.schedule.ScheduleErrorIDConstants.*;
+import static com.mercedesbenz.sechub.domain.schedule.ScheduleErrorIDConstants.CRITICAL;
 
 import java.time.LocalDateTime;
 import java.util.Set;

@@ -1,11 +1,12 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.scenario22;
 
-import static com.mercedesbenz.sechub.integrationtest.api.IntegrationTestMockMode.*;
+import static com.mercedesbenz.sechub.integrationtest.api.IntegrationTestMockMode.CODE_SCAN__CHECKMARX__MULTI__ZERO_WAIT;
+import static com.mercedesbenz.sechub.integrationtest.api.IntegrationTestMockMode.NOT_MOCKED;
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.internal.IntegrationTestExampleConstants.*;
+import static com.mercedesbenz.sechub.integrationtest.internal.IntegrationTestExampleConstants.PATH_TO_ZIPFILE_WITH_PDS_CODESCAN_LOW_FINDINGS;
 import static com.mercedesbenz.sechub.integrationtest.scenario22.Scenario22.*;
-import static org.junit.Assert.*;
+import static org.junit.Assert.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 

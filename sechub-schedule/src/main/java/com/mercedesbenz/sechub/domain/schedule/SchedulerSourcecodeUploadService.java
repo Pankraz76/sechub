@@ -2,7 +2,7 @@
 package com.mercedesbenz.sechub.domain.schedule;
 
 import static com.mercedesbenz.sechub.commons.core.CommonConstants.*;
-import static com.mercedesbenz.sechub.sharedkernel.util.Assert.*;
+import static com.mercedesbenz.sechub.sharedkernel.util.Assert.notNull;
 
 import java.io.IOException;
 import java.io.InputStream;

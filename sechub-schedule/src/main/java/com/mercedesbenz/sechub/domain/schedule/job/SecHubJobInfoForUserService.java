@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.schedule.job;
 
-import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.*;
+import static com.mercedesbenz.sechub.sharedkernel.DocumentationScopeConstants.SCOPE_JOB;
 
 import java.util.Map;
 import java.util.Optional;

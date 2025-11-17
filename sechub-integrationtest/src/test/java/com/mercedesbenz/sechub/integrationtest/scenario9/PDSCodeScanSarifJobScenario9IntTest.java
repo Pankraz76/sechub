@@ -1,13 +1,14 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.scenario9;
 
-import static com.mercedesbenz.sechub.commons.model.TrafficLight.*;
-import static com.mercedesbenz.sechub.integrationtest.api.IntegrationTestMockMode.*;
+import static com.mercedesbenz.sechub.commons.model.TrafficLight.RED;
+import static com.mercedesbenz.sechub.commons.model.TrafficLight.YELLOW;
+import static com.mercedesbenz.sechub.integrationtest.api.IntegrationTestMockMode.NOT_MOCKED;
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.as;
 import static com.mercedesbenz.sechub.integrationtest.scenario9.Scenario9.*;
-import static org.assertj.core.api.Assertions.*;
-import static org.junit.Assert.*;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertNotNull;
 
 import java.util.ArrayList;
 import java.util.List;

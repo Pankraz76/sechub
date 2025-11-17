@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.adapter.mock;
 
-import static java.util.Objects.*;
+import static java.util.Objects.requireNonNull;
 
 import java.net.URI;
 import java.util.Iterator;

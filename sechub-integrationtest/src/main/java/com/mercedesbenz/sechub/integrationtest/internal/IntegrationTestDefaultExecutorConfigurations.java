@@ -2,7 +2,8 @@
 package com.mercedesbenz.sechub.integrationtest.internal;
 
 import static com.mercedesbenz.sechub.commons.pds.PDSDefaultParameterKeyConstants.*;
-import static com.mercedesbenz.sechub.domain.scan.product.pds.PDSProductExecutorKeyConstants.*;
+import static com.mercedesbenz.sechub.domain.scan.product.pds.PDSProductExecutorKeyConstants.TIME_TO_WAIT_NEXT_CHECK_MILLIS;
+import static com.mercedesbenz.sechub.domain.scan.product.pds.PDSProductExecutorKeyConstants.TRUST_ALL_CERTIFICATES;
 import static com.mercedesbenz.sechub.integrationtest.api.TestProductExecutorIdentifier.*;
 import static com.mercedesbenz.sechub.wrapper.checkmarx.cli.CheckmarxWrapperKeyConstants.*;
 

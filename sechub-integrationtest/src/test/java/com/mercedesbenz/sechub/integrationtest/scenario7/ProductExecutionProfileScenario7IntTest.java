@@ -1,9 +1,11 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.integrationtest.scenario7;
 
-import static com.mercedesbenz.sechub.integrationtest.api.AssertExecutionProfile.*;
+import static com.mercedesbenz.sechub.integrationtest.api.AssertExecutionProfile.assertProfile;
+import static com.mercedesbenz.sechub.integrationtest.api.AssertExecutionProfile.assertProfileDoesNotExist;
 import static com.mercedesbenz.sechub.integrationtest.api.TestAPI.*;
-import static org.junit.Assert.*;
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertNotNull;
 
 import java.util.UUID;
 

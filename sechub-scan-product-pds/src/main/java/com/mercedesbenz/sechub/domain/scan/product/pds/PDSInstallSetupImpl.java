@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.domain.scan.product.pds;
 
-import static com.mercedesbenz.sechub.adapter.TimeConstants.*;
+import static com.mercedesbenz.sechub.adapter.TimeConstants.TIME_1_SECOND_IN_MILLISECONDS;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;

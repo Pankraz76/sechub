@@ -2,7 +2,8 @@
 package com.mercedesbenz.sechub.test.report;
 
 import static com.mercedesbenz.sechub.test.report.TestReportHelper.*;
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 
 import org.junit.jupiter.api.Test;
 

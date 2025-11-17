@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.adapter.netsparker;
 
-import static com.mercedesbenz.sechub.test.TestUtil.*;
+import static com.mercedesbenz.sechub.test.TestUtil.getSystemProperty;
+import static com.mercedesbenz.sechub.test.TestUtil.getSystemPropertyBooleanOrFalse;
 
 import java.net.MalformedURLException;
 import java.net.URI;

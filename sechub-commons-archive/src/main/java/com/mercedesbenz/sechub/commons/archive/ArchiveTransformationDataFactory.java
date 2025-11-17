@@ -1,7 +1,8 @@
 // SPDX-License-Identifier: MIT
 package com.mercedesbenz.sechub.commons.archive;
 
-import static com.mercedesbenz.sechub.commons.archive.ArchiveConstants.*;
+import static com.mercedesbenz.sechub.commons.archive.ArchiveConstants.DATA_SECTION_FOLDER;
+import static com.mercedesbenz.sechub.commons.archive.ArchiveConstants.DATA_SECTION_IDENTIFIER;
 
 /**
  * A factory which creates archive transformation data.<br>

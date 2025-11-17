@@ -2,7 +2,6 @@
 package com.mercedesbenz.sechub.wrapper.checkmarx.scan;
 
 import static org.junit.jupiter.api.Assertions.*;
-import static org.mockito.ArgumentMatchers.*;
 import static org.mockito.Mockito.*;
 
 import org.junit.jupiter.api.BeforeEach;
