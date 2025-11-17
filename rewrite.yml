@@ -12,6 +12,7 @@ recipeList:
   - org.openrewrite.gradle.EnableGradleBuildCache
   - org.openrewrite.gradle.EnableGradleParallelExecution
   - org.openrewrite.java.RemoveUnusedImports
+  # - org.openrewrite.java.spring.boot3.SpringBoot33BestPractices
   # - io.moderne.java.spring.boot3.SpringBoot3BestPractices
   # - org.openrewrite.gradle.GradleBestPractices
   # - org.openrewrite.java.migrate.UpgradeToJava17
