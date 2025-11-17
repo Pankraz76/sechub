@@ -3,8 +3,8 @@ package com.mercedesbenz.sechub.docgen.util;
 
 import java.io.BufferedWriter;
 import java.io.File;
-import java.io.FileWriter;
 import java.io.IOException;
+import java.nio.file.Files;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -76,7 +76,7 @@ public class DocGenTextFileWriter {
                 throw new IllegalStateException("was not able to create new file:" + targetFile);
             }
         }
-        try (BufferedWriter bw = new BufferedWriter(new FileWriter(targetFile))) {
+        try (BufferedWriter bw = Files.newBufferedWriter(targetFile.toPath())) {
             bw.write(text);
         }
         if (GeneratorConstants.DEBUG) {

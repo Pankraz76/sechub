@@ -209,7 +209,7 @@ class SafeArchiveInputStreamTest {
     }
 
     private ZipArchiveInputStream createZipArchiveInputStream(long entriesCount, FileSize entryFileSize, long maxDirectoryDepth) throws IOException {
-        File file = File.createTempFile("archive", ".zip");
+        File file = Files.createTempFile("archive", ".zip").toFile();
         tempFiles.add(file);
         try (FileOutputStream fos = new FileOutputStream(file);
                 BufferedOutputStream bos = new BufferedOutputStream(fos);
@@ -253,7 +253,7 @@ class SafeArchiveInputStreamTest {
     private void extractData(ArchiveEntry entry, InputStream inputStream) throws IOException {
         if (!entry.isDirectory()) {
             // If it's a file, write its contents to a new file
-            File file = File.createTempFile("tempfile", ".tmp");
+            File file = Files.createTempFile("tempfile", ".tmp").toFile();
             tempFiles.add(file);
             FileOutputStream fos = new FileOutputStream(file);
             IOUtils.copy(inputStream, fos);

@@ -12,7 +12,6 @@ import java.io.BufferedWriter;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
-import java.io.FileWriter;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
@@ -304,7 +303,7 @@ public class AwsS3JobStorageS3MockTest {
         Path tmpFilePath = TestUtil.createTempFileInBuildFolder("storage_test", "txt");
         File tmpFile = tmpFilePath.toFile();
 
-        try (BufferedWriter bw = new BufferedWriter(new FileWriter(tmpFile))) {
+        try (BufferedWriter bw = Files.newBufferedWriter(tmpFile.toPath())) {
             bw.write(TEST_DATA);
         }
 

@@ -3,8 +3,8 @@ package com.mercedesbenz.sechub.developertools.admin.importer;
 
 import java.io.BufferedWriter;
 import java.io.File;
-import java.io.FileWriter;
 import java.io.IOException;
+import java.nio.file.Files;
 import java.util.Iterator;
 import java.util.List;
 
@@ -34,7 +34,7 @@ public class SimpleCSVExporter {
                 sb.append("\n");
             }
         }
-        try (BufferedWriter br = new BufferedWriter(new FileWriter(file));) {
+        try (BufferedWriter br = Files.newBufferedWriter(file.toPath());) {
             br.write(sb.toString());
         }
     }

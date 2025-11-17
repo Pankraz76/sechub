@@ -303,6 +303,9 @@ public class TestUtil {
             ZipEntry entry;
             while ((entry = zipInputStream.getNextEntry()) != null) {
                 final Path toPath = unzipTo.resolve(entry.getName());
+                if (!toPath.normalize().startsWith(unzipTo.normalize())) {
+                    throw new IOException("Bad zip entry");
+                }
                 if (entry.isDirectory()) {
                     Files.createDirectory(toPath);
                 } else {
