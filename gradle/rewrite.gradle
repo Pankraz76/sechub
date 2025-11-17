@@ -9,7 +9,7 @@
 project.apply plugin: 'org.openrewrite.rewrite'
 
 rewrite {
-  activeRecipe('org.opensearch.openrewrite.SanityCheck')
+  activeRecipe('com.mercedesbenz.sechub.openrewrite.SanityCheck')
   exclusions.addAll('**/gen/src/main**')
   setExportDatatables(true)
   setFailOnDryRunResults(true)
