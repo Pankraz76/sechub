@@ -20,6 +20,7 @@ dependencies {
     rewrite("org.openrewrite.recipe:rewrite-migrate-java:3.21.1")
     rewrite("org.openrewrite.recipe:rewrite-java-security:3.20.0")
     rewrite("org.openrewrite.recipe:rewrite-rewrite:0.15.0")
+    rewrite("org.openrewrite.recipe:rewrite-spring:6.18.0")
     rewrite("org.openrewrite.recipe:rewrite-static-analysis:2.21.0")
     rewrite("org.openrewrite.recipe:rewrite-third-party:0.30.0")
 }
